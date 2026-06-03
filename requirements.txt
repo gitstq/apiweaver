@@ -1,0 +1,7 @@
+# Dependencies
+click>=8.1.0
+requests>=2.31.0
+pyyaml>=6.0
+
+# Development
+pytest>=7.0
